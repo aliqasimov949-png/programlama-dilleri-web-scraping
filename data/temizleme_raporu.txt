@@ -1,0 +1,54 @@
+Dosya: bs4_kitaplar_raw.csv
+Kayıt önce: 300
+Kayıt sonra: 300
+Silinen tekrar: 0
+Eksik değer özeti:
+                  alan  eksik_deger_sayisi
+             kitap_adi                   0
+                 fiyat                   0
+                  puan                   0
+           stok_durumu                   0
+              kategori                   0
+              aciklama                   1
+                   upc                   0
+             urun_tipi                   0
+        vergisiz_fiyat                   0
+         vergili_fiyat                   0
+                 vergi                   0
+            stok_adedi                   0
+          yorum_sayisi                   0
+         kaynak_yontem                   0
+            urun_linki                   0
+         fiyat_sayisal                   0
+vergisiz_fiyat_sayisal                   0
+ vergili_fiyat_sayisal                   0
+         vergi_sayisal                   0
+    stok_adedi_sayisal                   0
+
+Dosya: scrapling_kitaplar_raw.csv
+Kayıt önce: 300
+Kayıt sonra: 300
+Silinen tekrar: 0
+Eksik değer özeti:
+                  alan  eksik_deger_sayisi
+             kitap_adi                   0
+                 fiyat                   0
+                  puan                   0
+           stok_durumu                 300
+              kategori                   0
+              aciklama                   1
+                   upc                   0
+             urun_tipi                   0
+        vergisiz_fiyat                   0
+         vergili_fiyat                   0
+                 vergi                   0
+            stok_adedi                   0
+          yorum_sayisi                   0
+         kaynak_yontem                   0
+            urun_linki                   0
+         fiyat_sayisal                   0
+vergisiz_fiyat_sayisal                   0
+ vergili_fiyat_sayisal                   0
+         vergi_sayisal                   0
+    stok_adedi_sayisal                   0
+

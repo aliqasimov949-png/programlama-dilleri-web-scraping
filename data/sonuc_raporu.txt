@@ -1,0 +1,7 @@
+PROGRAMLAMA DİLLERİ WEB SCRAPING PROJESİ SONUÇ RAPORU
+
+BeautifulSoup temiz kayıt sayısı: 300
+Scrapling temiz kayıt sayısı: 300
+
+Genel sonuç:
+BeautifulSoup4 statik HTML sayfaları için basit, hızlı ve öğretici bir yöntemdir. Scrapling ise modern scraping yaklaşımı, okunabilir kod yapısı ve adaptif scraping mantığıyla sayfa yapısı değişikliklerine karşı daha sürdürülebilir bir çözüm sunar.

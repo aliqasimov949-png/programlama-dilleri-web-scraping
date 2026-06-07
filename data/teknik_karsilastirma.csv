@@ -1,0 +1,10 @@
+﻿Olcut,BeautifulSoup4_Klasik_Yontem,Scrapling_Yeni_Nesil_Yontem
+Kurulum kolaylığı,"requests, beautifulsoup4 ve pandas kurulumu oldukça kolaydır.",Scrapling modern bir araçtır. Temel kullanım kolaydır; gelişmiş dinamik özelliklerde ek kurulum gerekebilir.
+Kod uzunluğu,HTML ayrıştırma manuel olduğu için detay sayfası eklendikçe kod uzar.,CSS seçicilerle daha kompakt ve modern bir yapı kurulabilir.
+Veri çekme başarısı,BeautifulSoup ile 300 temiz kayıt elde edilmiştir.,Scrapling ile 300 temiz kayıt elde edilmiştir.
+Dinamik sayfalara uyum,BeautifulSoup statik HTML için uygundur. Dinamik sayfalarda Selenium gerekir.,"Scrapling, Fetcher yanında modern ve dinamik yapılara uyum sağlayan seçenekler sunar."
+Hata yönetimi,Hata kontrolü daha çok manuel olarak yazılır.,Fetcher yapısı daha düzenli istek akışı sağlar.
+Hız,Statik sayfalarda hızlıdır.,Statik sayfalarda hızlıdır; gelişmiş özelliklere göre hız değişebilir.
+Okunabilirlik,Başlangıç düzeyi için anlaşılırdır fakat kod büyüdükçe karmaşıklaşabilir.,Modern seçici yapısı sayesinde okunabilirlik yüksektir.
+Sürdürülebilirlik,Sayfa HTML yapısı değişirse seçiciler elle güncellenmelidir.,Adaptif scraping yaklaşımı nedeniyle değişen sayfa yapılarına karşı daha dayanıklı tasarlanmıştır.
+Etik kullanım,"Robots.txt kontrol edilmiş, bekleme süresi kullanılmış, kişisel veri toplanmamıştır.",Aynı etik kurallar Scrapling uygulamasında da korunmuştur.
